@@ -46,9 +46,7 @@ Contact
                                                                     
 -->                                                                    
 
-<img src="https://devimages-cdn.apple.com/wwdc-services/articles/images/17485106-BDD1-4988-9B7B-F95BC2AFFE79/2048.jpeg" alt="news_image" width="100"/>  
-
 ## App Store Award finalists announced  
 
 ###### November 18, 2026  
-<p>Every year, the App Store Awards celebrate the very best and most impactful apps and games on the App Store, and the developers behind them.</p><p><a href="https://developer.apple.com/app-store/app-store-awards-2026/">Meet the finalists</a> </p>  
+Every year, the App Store Awards celebrate the very best and most impactful apps and games on the App Store, and the developers behind them.  
