@@ -46,7 +46,7 @@ Contact
                                                                     
 -->                                                                    
 
-## App Store Award finalists announced  
+## App Store Award winners announced  
 
-###### November 18, 2026  
-Every year, the App Store Awards celebrate the very best and most impactful apps and games on the App Store, and the developers behind them.  
+###### December 03, 2026  
+Join us in celebrating the outstanding work of these developers from around the world.  
