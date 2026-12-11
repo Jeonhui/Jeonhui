@@ -46,7 +46,7 @@ Contact
                                                                     
 -->                                                                    
 
-## App Store Award winners announced  
+## Hello Developer: December 2026  
 
-###### December 03, 2026  
-Join us in celebrating the outstanding work of these developers from around the world.  
+###### December 08, 2026  
+In this edition: Watch a new agentic coding video series, meet this year's App Store Award winners, catch up on Touch on Mac Group Labs, and more.  
