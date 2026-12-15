@@ -46,7 +46,7 @@ Contact
                                                                     
 -->                                                                    
 
-## Hello Developer: December 2026  
+## Get ready with the latest beta releases  
 
-###### December 08, 2026  
-In this edition: Watch a new agentic coding video series, meet this year's App Store Award winners, catch up on Touch on Mac Group Labs, and more.  
+###### December 15, 2026  
+The beta versions of iOS 27.4, iPadOS 27.4, macOS 27.4, tvOS 27.4, visionOS 27.4, and watchOS 27.4 are now available.  
