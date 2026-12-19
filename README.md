@@ -46,7 +46,7 @@ Contact
                                                                     
 -->                                                                    
 
-## Get ready with the latest beta releases  
+## Dive into agentic coding  
 
-###### December 15, 2026  
-The beta versions of iOS 27.4, iPadOS 27.4, macOS 27.4, tvOS 27.4, visionOS 27.4, and watchOS 27.4 are now available.  
+###### December 18, 2026  
+Explore what it takes to work effectively with agents.  
