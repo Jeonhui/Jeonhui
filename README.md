@@ -46,7 +46,7 @@ Contact
                                                                     
 -->                                                                    
 
-## Dive into agentic coding  
+## High frequency: Inside the ever-evolving world of *Wuthering Waves*  
 
-###### December 18, 2026  
-Explore what it takes to work effectively with agents.  
+###### December 22, 2026  
+With combat that’s a symphony of perfectly timed dodges, parries, and lightning-quick character swaps, *Wuthering Waves* is a game fine-tuned for speed.  
