@@ -46,7 +46,7 @@ Contact
                                                                     
 -->                                                                    
 
-## High frequency: Inside the ever-evolving world of *Wuthering Waves*  
+## Age assurance frameworks and updates  
 
-###### December 22, 2026  
-With combat that’s a symphony of perfectly timed dodges, parries, and lightning-quick character swaps, *Wuthering Waves* is a game fine-tuned for speed.  
+###### December 23, 2026  
+Age assurance laws and related requirements continue to evolve across regions. Follow the latest developments and find new resources we’re adding to help you plan for the obligations that apply to your apps and games.  
